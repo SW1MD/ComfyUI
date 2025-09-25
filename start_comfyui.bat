@@ -1,0 +1,3 @@
+@echo off
+echo Starting ComfyUI with Python 3.11...
+C:\Users\murf\AppData\Local\Programs\Python\Python311\python.exe main.py
